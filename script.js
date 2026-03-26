@@ -33,3 +33,8 @@ for (let product of products) {
 
 // Create a store object
 const store = new Store();
+
+// Add products to the store inventory
+store.addProduct(product1);
+store.addProduct(milk);
+store.addProduct(bread);
