@@ -18,3 +18,15 @@ const bread = new PerishableProduct("Bread", 3.49, 15, "2026-03-30");
 // Print their details
 console.log(milk.toString());
 console.log(bread.toString());
+
+// Put all products into an array
+const products = [product1, milk, bread];
+
+// Apply 15% discount
+Product.applyDiscount(products, 0.15);
+
+// Print updated products
+console.log("After discount:");
+for (let product of products) {
+    console.log(product.toString());
+}
