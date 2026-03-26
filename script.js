@@ -4,6 +4,8 @@ import Store from "./store.js";
 
 // Create a sample product
 const product1 = new Product("Apple", 2.50, 50);
+const rice = new Product("Rice", 8.99, 10);
+const eggs = new Product("Eggs", 5.49, 12);
 
 // Print product details
 console.log(product1.toString());
