@@ -8,6 +8,17 @@ class Store {
     addProduct(product) {
         this.inventory.push(product);
     }
+
+    // Returns the total value of all products in the inventory
+    getInventoryValue() {
+        let total = 0;
+
+        for (let product of this.inventory) {
+            total += product.getTotalValue();
+        }
+
+        return total;
+    }
 }
 
 export default Store;
