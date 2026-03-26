@@ -38,3 +38,6 @@ const store = new Store();
 store.addProduct(product1);
 store.addProduct(milk);
 store.addProduct(bread);
+
+// Print total inventory value
+console.log("Total Inventory Value:", store.getInventoryValue());
