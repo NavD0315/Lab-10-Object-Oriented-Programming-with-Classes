@@ -41,3 +41,12 @@ store.addProduct(bread);
 
 // Print total inventory value
 console.log("Total Inventory Value:", store.getInventoryValue());
+
+// Search for a product by name
+const foundProduct = store.findProductByName("Milk");
+
+if (foundProduct) {
+    console.log("Found Product:", foundProduct.toString());
+} else {
+    console.log("Product not found.");
+}
