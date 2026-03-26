@@ -8,3 +8,13 @@ console.log(product1.toString());
 
 // Print total value
 console.log("Total Value:", product1.getTotalValue());
+
+import PerishableProduct from "./perishableProduct.js";
+
+// Create perishable products
+const milk = new PerishableProduct("Milk", 4.99, 20, "2026-04-01");
+const bread = new PerishableProduct("Bread", 3.49, 15, "2026-03-30");
+
+// Print their details
+console.log(milk.toString());
+console.log(bread.toString());
