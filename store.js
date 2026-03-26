@@ -19,6 +19,16 @@ class Store {
 
         return total;
     }
+
+    // Finds a product by name and returns it, or null if not found
+    findProductByName(name) {
+        for (let product of this.inventory) {
+            if (product.name === name) {
+                return product;
+            }
+        }
+        return null;
+    }
 }
 
 export default Store;
