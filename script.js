@@ -1,4 +1,6 @@
 import Product from "./product.js";
+import PerishableProduct from "./perishableProduct.js";
+import Store from "./store.js";
 
 // Create a sample product
 const product1 = new Product("Apple", 2.50, 50);
@@ -8,8 +10,6 @@ console.log(product1.toString());
 
 // Print total value
 console.log("Total Value:", product1.getTotalValue());
-
-import PerishableProduct from "./perishableProduct.js";
 
 // Create perishable products
 const milk = new PerishableProduct("Milk", 4.99, 20, "2026-04-01");
@@ -30,3 +30,6 @@ console.log("After discount:");
 for (let product of products) {
     console.log(product.toString());
 }
+
+// Create a store object
+const store = new Store();
