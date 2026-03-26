@@ -22,7 +22,7 @@ console.log(milk.toString());
 console.log(bread.toString());
 
 // Put all products into an array
-const products = [product1, milk, bread];
+const products = [product1, rice, eggs, milk, bread];
 
 // Apply 15% discount
 Product.applyDiscount(products, 0.15);
@@ -38,6 +38,8 @@ const store = new Store();
 
 // Add products to the store inventory
 store.addProduct(product1);
+store.addProduct(rice);
+store.addProduct(eggs);
 store.addProduct(milk);
 store.addProduct(bread);
 
